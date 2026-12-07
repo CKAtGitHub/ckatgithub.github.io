@@ -2,7 +2,7 @@
 layout: post
 title: '上下文越长，加速越猛：腾讯混元 DFly2 把投机采样做成了"常驻加速器"'
 subtitle: '拆解 KV Share、Index Share、Hidden Correction 与 DFly-OPD——为什么长上下文里的草稿模型不该再"另起炉灶"'
-date: 2026-12-07 09:47:35 +0800
+date: 2026-12-07 13:47:35 +0800
 tags: [投机采样, 稀疏注意力, 长上下文推理, KV Cache, PD分离]
 keywords: '森林有鱼, 有鱼智界, CK·黄, 终身学习, AI员工, AI, 人工智能, 技术分享, 投机采样, 稀疏注意力, 长上下文推理, KV Cache, PD分离'
 comments: true

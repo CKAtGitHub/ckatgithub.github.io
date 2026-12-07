@@ -2,7 +2,7 @@
 layout: post
 title: 'Super-agent 架构：让主 Agent 管协作，让运行时管连续性'
 subtitle: '从多会话切换的注意力税，到 Router / Worker / Job 的分工，再到 AgentScope Durable 的检查点、等待记录与结果投递——一次把"派活"从对话里拆出来的工程拆解'
-date: 2026-12-07 09:54:48 +0800
+date: 2026-12-07 13:54:48 +0800
 tags: [AI Agent, Super-agent, 多智能体协作, AgentScope, Durable Execution]
 keywords: '森林有鱼, 有鱼智界, CK·黄, 终身学习, AI员工, AI, 人工智能, 技术分享, AI Agent, Super-agent, 多智能体协作, AgentScope, Durable Execution'
 comments: true
